@@ -12,7 +12,7 @@ Au cours de nos formations à distance, nous utiliserons différents outils pour
 
 Nous utiliserons notamment l'espace de travail Teams qui sera mis à disposition pour la formation. Il sera utilisé pour les conférences vidéo et audio, mais également pour laisser des commentaires et partager des fichiers entre les participants.
 
-En outre, nous utiliserons un site internet qui contiendra tout le contenu de la formation. Ce site sera mis à jour régulièrement, il est donc important de le recharger régulièrement. Enfin, pour la partie pratique de la formation, nous utiliserons des serveurs distants accessibles en mode graphique via le site `https://votreTRIGRAM.sc.kumalabs.consulting`.
+En outre, nous utiliserons un site internet qui contiendra tout le contenu de la formation. Ce site sera mis à jour régulièrement, il est donc important de le recharger régulièrement. Enfin, pour la partie pratique de la formation, nous utiliserons des serveurs distants accessibles en mode graphique via le site `https://votreTRIGRAM.sc.kumalabs.fr`.
 
 ### Serveurs distants
 
@@ -22,7 +22,7 @@ Les avantages de l'utilisation de serveurs distants sont de deux ordres :
 
 ### Connexion à Guacamole
 
-- Connectez-vous à `https://votreTRIGRAM.sc.kumalabs.consulting` avec comme login votre TRIGRAM (sans point ni tirets) et comme mot de passe `Bdx33;;`.
+- Connectez-vous à `https://votreTRIGRAM.sc.kumalabs.fr` avec comme login votre TRIGRAM (sans point ni tirets) et comme mot de passe communiqué par le formateur.
 
 Normalement vous devriez avoir une connexion disponible (RDP).
 
