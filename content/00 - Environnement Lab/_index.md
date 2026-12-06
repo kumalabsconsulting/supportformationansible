@@ -24,9 +24,9 @@ Dans le cadre d'une formation à distance, toutes les VM sont installé avec cha
 ### Instructions pour toutes plateformes avec un desktop
 
 - Lancez votre navigateur, Chrome, Firefox ou Brave
-    - Connectez-vous à votre environnement grâce à votre trigram =>  `https://trigram.sc.kumalabs.consulting`
+    - Connectez-vous à votre environnement grâce à votre trigram =>  `https://trigram.sc.kumalabs.fr`
     - Tapez le login => `bdxuser`
-    - Tapez le mot de passe `Bdx33;;`
+    - Tapez le mot de passe communiqué par le formateur
 
 
 ### Une fois sur la session linux desktop distante
@@ -45,7 +45,7 @@ Dans le cadre d'une formation présentielle dans vos locaux, il y a deux possibi
 
 | **Source**   | **Protocol** | **Port** | **Destination**       | **Protocol** | **Port** | **Comments**                            |
 |:------------:|:------------:|:--------:|:---------------------:|:------------:|:--------:|:---------------------------------------|
-| VM formation | TCP          | Any      | *.kumalabs.consulting | TCP          | 80/443   | HTTP/HTTPS to our domain                |
+| VM formation | TCP          | Any      | *.kumalabs.fr | TCP          | 80/443   | HTTP/HTTPS to our domain                |
 
 **Note**
 https://tableconvert.com/markdown-generator
